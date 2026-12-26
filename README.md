@@ -57,6 +57,15 @@ flowchart LR
 
 ---
 
+## 💼 Usecase
+
+
+https://github.com/user-attachments/assets/95ca7012-f71e-478f-97dd-cbf49aaed293
+
+
+
+---
+
 ## 🎯 Flagship Reasoning
 
 **[🔬 reasoning-xray](https://github.com/kentKH245/reasoning-xray)** — Pure-Markdown epistemic calibration skill for Gemini, Claude, ChatGPT, and DeepSeek. Forces adversarial testing and deterministic `VETO` escalation to block blind LLM approvals.
