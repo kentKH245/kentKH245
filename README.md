@@ -1,32 +1,38 @@
 <div align="center">
 
 # Kent (`kentKH245`)
-
 ### Deterministic, Auditable, and Zero-Bloat AI Systems
 
-Building verifiable AI agent workflows, document intelligence pipelines, and CPU-only engineering tools.
-
-
+Building verifiable AI agent workflows, document intelligence pipelines, and CPU-only engineering tools.<br/>
 Focused on solving the production **last mile**—eliminating hallucinations, enforcing citation integrity, and shipping lean Python systems without GPU burn.
 
-[GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245)
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-kentKH245-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kentKH245)
+![Status](https://img.shields.io/badge/Open_To-AI_Agent_Engineering_%7C_FinTech_%26_RegTech_AI_%7C_Consulting-10B981?style=for-the-badge)
+
+<br/>
+
+![The Forge Suite Pipeline](./assets/forge-pipeline.gif)
 
 </div>
+
+---
 
 ## ⚙️ The Forge Suite — End-to-End Agent Pipeline
 
 Instead of disconnected prompts, the **Forge Suite** is a modular, zero-dependency toolkit covering the full lifecycle from raw document ingestion to verified executive delivery:
 
-```
+```mermaid
 flowchart LR
-    A[📄 doc-forge<br/>Ingest] --> B[🔍 diff-forge<br/>Compare]
-    A --> C[📚 research-forge<br/>Investigate]
-    S[🕸️ scraper-forge<br/>Extract] --> C
-    B --> D[🛡️ audit-forge<br/>Verify]
+    A["📄 doc-forge<br/>Ingest"] --> B["🔍 diff-forge<br/>Compare"]
+    A --> C["📚 research-forge<br/>Investigate"]
+    S["🕸️ scraper-forge<br/>Extract"] --> C
+    B --> D["🛡️ audit-forge<br/>Verify"]
     C --> D
-    D <--> M[🧠 memory-forge<br/>Govern]
-    D --> E[📊 brief-forge<br/>Deliver]
-    D --> F[🎬 frame-forge<br/>Render]
+    D <--> M["🧠 memory-forge<br/>Govern"]
+    D --> E["📊 brief-forge<br/>Deliver"]
+    D --> F["🎬 frame-forge<br/>Render"]
 
     style A fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
     style S fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
@@ -36,37 +42,35 @@ flowchart LR
     style M fill:#f3e8ff,stroke:#9333ea,color:#3b0764
     style E fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
     style F fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-
 ```
 
-| Stage | Repository | What It Solves | 
-| ----- | ----- | ----- | 
-| **Ingest** | [**doc-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fdoc-forge) | Converts PDF, Office, HTML, audio, and web pages into clean, structure-preserving Markdown for LLM/RAG pipelines. | 
-| **Extract** | [**scraper-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fscraper-forge) | Pure-Markdown web scraper builder for repeatable data extraction and internal JSON/API discovery. | 
-| **Compare** | [**diff-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fdiff-forge) | Deterministic contract, spreadsheet, and regulatory circular (HKEX/SFC/HKMA) redlining with numeric delta checks. | 
-| **Investigate** | [**research-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fresearch-forge) | Multi-source research CLI with 4-tier source gating, arXiv/DOI/PubMed deduplication, and evidence ledgers. | 
-| **Verify** | [**audit-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Faudit-forge) | Institutional fact-checking and citation/URL integrity auditor across open-web and local-document modes. | 
-| **Govern** | [**memory-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fmemory-forge) | Project-local SQLite + FTS5 bi-temporal agent memory, drift detection, and reusable playbook governance. | 
-| **Deliver** | [**brief-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fbrief-forge) | Compiles executive memos, SOPs, and 16:9 slide decks (DOCX/PPTX/HTML/EML) with built-in PII redaction. | 
-| **Render** | [**frame-forge**](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FkentKH245%2Fframe-forge) | 100% CPU-only Python motion-graphics engine rendering deterministic MP4/GIF explainers with synced narration. | 
+| Stage | Repository | What It Solves |
+| :--- | :--- | :--- |
+| **Ingest** | **[doc-forge](https://github.com/kentKH245/doc-forge)** | Converts PDF, Office, HTML, audio, and web pages into clean, structure-preserving Markdown for LLM/RAG pipelines. |
+| **Extract** | **[scraper-forge](https://github.com/kentKH245/scraper-forge)** | Pure-Markdown web scraper builder for repeatable data extraction and internal JSON/API discovery. |
+| **Compare** | **[diff-forge](https://github.com/kentKH245/diff-forge)** | Deterministic contract, spreadsheet, and regulatory circular (HKEX/SFC/HKMA) redlining with numeric delta checks. |
+| **Investigate** | **[research-forge](https://github.com/kentKH245/research-forge)** | Multi-source research CLI with 4-tier source gating, arXiv/DOI/PubMed deduplication, and evidence ledgers. |
+| **Verify** | **[audit-forge](https://github.com/kentKH245/audit-forge)** | Institutional fact-checking and citation/URL integrity auditor across open-web and local-document modes. |
+| **Govern** | **[memory-forge](https://github.com/kentKH245/memory-forge)** | Project-local SQLite + FTS5 bi-temporal agent memory, drift detection, and reusable playbook governance. |
+| **Deliver** | **[brief-forge](https://github.com/kentKH245/brief-forge)** | Compiles executive memos, SOPs, and 16:9 slide decks (DOCX/PPTX/HTML/EML) with built-in PII redaction. |
+| **Render** | **[frame-forge](https://github.com/kentKH245/frame-forge)** | 100% CPU-only Python motion-graphics engine rendering deterministic MP4/GIF explainers with synced narration. |
 
-## 🎯 Flagship Reasoning & Open-Source
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🔬 <a href="https://github.com/kentKH245/reasoning-xray">reasoning-xray</a></h3>
-<p>Pure-Markdown epistemic calibration skill for Gemini, Claude, ChatGPT, and DeepSeek. Forces adversarial testing and deterministic <code>VETO</code> escalation to block blind LLM approvals.</p>
-</td>
-<td width="50%" valign="top">
-<h3>🌐 Upstream: <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a></h3>
-<p>Contributed workflow improvements to the <code>deep-research</code> skill via upstream PR, backed by before/after API pricing benchmarks across Gemini, OpenAI, and Anthropic Claude.</p>
-</td>
-</tr>
-</table>
+## 🎯 Flagship Reasoning
+
+**[🔬 reasoning-xray](https://github.com/kentKH245/reasoning-xray)** — Pure-Markdown epistemic calibration skill for Gemini, Claude, ChatGPT, and DeepSeek. Forces adversarial testing and deterministic `VETO` escalation to block blind LLM approvals.
+
+---
 
 ## 🛠️ Core Stack
 
 <div align="center">
+
+![Python](https://img.shields.io/badge/Python-Zero_Dependency_CLIs-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite_%26_FTS5-Agent_Memory-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers_%26_KV-Serverless-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![CPU Video](https://img.shields.io/badge/CPU--Only_Video-Motion_Graphics-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Markdown](https://img.shields.io/badge/Agent_Skills-Pure_Markdown-111827?style=flat-square&logo=markdown&logoColor=white)
 
 </div>
