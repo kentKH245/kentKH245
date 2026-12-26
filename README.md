@@ -66,9 +66,20 @@ https://github.com/user-attachments/assets/95ca7012-f71e-478f-97dd-cbf49aaed293
 
 ---
 
-## 🎯 Flagship Reasoning
+## 🎯 Flagship Reasoning & Decision Skills
 
-**[🔬 reasoning-xray](https://github.com/kentKH245/reasoning-xray)** — Pure-Markdown epistemic calibration skill for Gemini, Claude, ChatGPT, and DeepSeek. Forces adversarial testing and deterministic `VETO` escalation to block blind LLM approvals.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔬 <a href="https://github.com/kentKH245/reasoning-xray">reasoning-xray</a></h3>
+      <p>Pure-Markdown epistemic calibration skill for Gemini, Claude, ChatGPT, and DeepSeek. Forces adversarial testing and deterministic <code>VETO</code> escalation to block blind LLM approvals.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/kentKH245/jev-mode">jev-mode</a></h3>
+      <p>Pure-Markdown System-1 typed decision skill inspired by TypeSafe AI's Jev model. Turns chat into a strict JSON-only classifier supporting <code>noul</code>, <code>choice</code>, and <code>score</code> primitives with fail-closed <code>proceed</code>/<code>review</code>/<code>abstain</code> gating.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
