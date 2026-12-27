@@ -11,15 +11,18 @@ Focused on solving the production **last mile**: eliminating hallucinations, enf
 [![GitHub](https://img.shields.io/badge/GitHub-kentKH245-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kentKH245)
 ![Status](https://img.shields.io/badge/Open_To-AI_Agent_Engineering_%7C_FinTech_%26_RegTech_AI_%7C_Consulting-10B981?style=for-the-badge)
 
-<br/>
-
-![The Forge Suite Pipeline](./assets/forge-pipeline.gif)
-
 </div>
+
+## 🪪 About My Works
+
+https://github.com/user-attachments/assets/f1f14ed3-d450-4b9e-b03a-7e9b6380d356
+
 
 ---
 
 ## ⚙️ The Forge Suite: End-to-End Agent Pipeline
+
+![The Forge Suite Pipeline](./assets/forge-pipeline.gif)
 
 Instead of disconnected prompts, the **Forge Suite** (fronted by `intake-gate` and governed by `harness-guard`) is a modular, zero-dependency toolkit covering the full lifecycle from ambiguity triage and raw ingestion to verified executive delivery:
 
