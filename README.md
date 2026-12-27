@@ -4,7 +4,7 @@
 ### Deterministic, Auditable, and Zero-Bloat AI Systems
 
 Building verifiable AI agent workflows, document intelligence pipelines, and CPU-only engineering tools.<br/>
-Focused on solving the production **last mile**—eliminating hallucinations, enforcing citation integrity, and shipping lean Python systems without GPU burn.
+Focused on solving the production **last mile**: eliminating hallucinations, enforcing citation integrity, and shipping lean Python systems without GPU burn.
 
 <br/>
 
@@ -19,25 +19,30 @@ Focused on solving the production **last mile**—eliminating hallucinations, en
 
 ---
 
-## ⚙️ The Forge Suite — End-to-End Agent Pipeline
+## ⚙️ The Forge Suite: End-to-End Agent Pipeline
 
-Instead of disconnected prompts, the **Forge Suite** is a modular, zero-dependency toolkit covering the full lifecycle from raw document ingestion to verified executive delivery:
+Instead of disconnected prompts, the **Forge Suite** (fronted by `intake-gate` and governed by `harness-guard`) is a modular, zero-dependency toolkit covering the full lifecycle from ambiguity triage and raw ingestion to verified executive delivery:
 
 ```mermaid
 flowchart LR
-    A["📄 doc-forge<br/>Ingest"] --> B["🔍 diff-forge<br/>Compare"]
+    I["🚦 intake-gate<br/>Triage"] --> A["📄 doc-forge<br/>Ingest"]
+    I --> S["🕸️ scraper-forge<br/>Extract"]
+    A --> B["🔍 diff-forge<br/>Compare"]
     A --> C["📚 research-forge<br/>Investigate"]
-    S["🕸️ scraper-forge<br/>Extract"] --> C
-    B --> D["🛡️ audit-forge<br/>Verify"]
-    C --> D
+    S --> C
+    B --> H["🔒 harness-guard<br/>Control"]
+    C --> H
+    H --> D["🛡️ audit-forge<br/>Verify"]
     D <--> M["🧠 memory-forge<br/>Govern"]
     D --> E["📊 brief-forge<br/>Deliver"]
     D --> F["🎬 frame-forge<br/>Render"]
 
+    style I fill:#f1f5f9,stroke:#475569,color:#0f172a
     style A fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
     style S fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
     style B fill:#f0fdf4,stroke:#16a34a,color:#14532d
     style C fill:#f0fdf4,stroke:#16a34a,color:#14532d
+    style H fill:#fff1f2,stroke:#e11d48,color:#881337
     style D fill:#fef3c7,stroke:#d97706,color:#78350f
     style M fill:#f3e8ff,stroke:#9333ea,color:#3b0764
     style E fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
@@ -57,18 +62,19 @@ flowchart LR
 
 ---
 
-## 💼 Usecase
-
-
-https://github.com/user-attachments/assets/95ca7012-f71e-478f-97dd-cbf49aaed293
-
-(Yes this is rendered by frame-forge)
-
----
-
-## 🎯 Flagship Reasoning & Decision Skills
+## 🎯 Control, Reasoning & Decision Skills
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚦 <a href="https://github.com/kentKH245/intake-gate">intake-gate</a></h3>
+      <p>Layer 00 bilingual intake triage, blocking ambiguity gate, and contract compiler. Separates missing inputs from safe defaults, picks the minimum downstream pipeline, and emits a ready-to-run JSON contract for <code>harness-guard</code>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔒 <a href="https://github.com/kentKH245/harness-guard">harness-guard</a></h3>
+      <p>Deterministic offline execution-control CLI and adaptive-depth reasoning loop. Enforces dual-confidence gating, readonly scope, auto-rollback ratchets, strategy pivots, and offline contract verification.</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/kentKH245/reasoning-xray">reasoning-xray</a></h3>
