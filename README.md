@@ -28,24 +28,26 @@ Instead of disconnected prompts, the **Forge Suite** (fronted by `intake-gate` a
 
 ```mermaid
 flowchart LR
-    I["🚦 intake-gate<br/>Triage"] --> A["📄 doc-forge<br/>Ingest"]
-    I --> S["🕸️ scraper-forge<br/>Extract"]
-    A --> B["🔍 diff-forge<br/>Compare"]
-    A --> C["📚 research-forge<br/>Investigate"]
-    S --> C
-    B --> H["🔒 harness-guard<br/>Control"]
-    C --> H
-    H --> D["🛡️ audit-forge<br/>Verify"]
-    D <--> M["🧠 memory-forge<br/>Govern"]
-    D --> E["📊 brief-forge<br/>Deliver"]
-    D --> F["🎬 frame-forge<br/>Render"]
+    I["🚦 intake-gate<br/>Triage & Contract"] --> HG
+
+    subgraph HG ["🔒 harness-guard (Execution Control Plane & Verification Harness)"]
+        direction LR
+        A["📄 doc-forge<br/>Ingest"] --> B["🔍 diff-forge<br/>Compare"]
+        A --> C["📚 research-forge<br/>Investigate"]
+        S["🕸️ scraper-forge<br/>Extract"] --> C
+        B --> D["🛡️ audit-forge<br/>Verify"]
+        C --> D
+        D <--> M["🧠 memory-forge<br/>Govern"]
+        D --> E["📊 brief-forge<br/>Deliver"]
+        D --> F["🎬 frame-forge<br/>Render"]
+    end
 
     style I fill:#f1f5f9,stroke:#475569,color:#0f172a
+    style HG fill:#fff1f2,stroke:#e11d48,stroke-width:2px,stroke-dasharray: 6 4,color:#881337
     style A fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
     style S fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
     style B fill:#f0fdf4,stroke:#16a34a,color:#14532d
     style C fill:#f0fdf4,stroke:#16a34a,color:#14532d
-    style H fill:#fff1f2,stroke:#e11d48,color:#881337
     style D fill:#fef3c7,stroke:#d97706,color:#78350f
     style M fill:#f3e8ff,stroke:#9333ea,color:#3b0764
     style E fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
