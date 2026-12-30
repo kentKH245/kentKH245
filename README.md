@@ -57,7 +57,7 @@ flowchart LR
 | Stage | Repository | What It Solves |
 | :--- | :--- | :--- |
 | **Ingest** | **[doc-forge](https://github.com/kentKH245/doc-forge)** | Converts PDF, Office, HTML, audio, and web pages into clean, structure-preserving Markdown for LLM/RAG pipelines. |
-| **Extract** | **[scraper-forge](https://github.com/kentKH245/scraper-forge)** | Pure-Markdown web scraper builder for repeatable data extraction and internal JSON/API discovery. |
+| **Extract** | **[scraper-forge](https://github.com/kentKH245/scraper-forge)** | Zero-dependency web reverse-engineering and repeatable scraper builder for data extraction and internal JSON/API discovery. |
 | **Compare** | **[diff-forge](https://github.com/kentKH245/diff-forge)** | Deterministic contract, spreadsheet, and regulatory circular (HKEX/SFC/HKMA) redlining with numeric delta checks. |
 | **Investigate** | **[research-forge](https://github.com/kentKH245/research-forge)** | Multi-source research CLI with 4-tier source gating, arXiv/DOI/PubMed deduplication, and evidence ledgers. |
 | **Verify** | **[audit-forge](https://github.com/kentKH245/audit-forge)** | Institutional fact-checking and citation/URL integrity auditor across open-web and local-document modes. |
