@@ -15,7 +15,8 @@ Focused on solving the production **last mile**: eliminating hallucinations, enf
 
 ## 🪪 About My Works
 
-https://github.com/user-attachments/assets/f1f14ed3-d450-4b9e-b03a-7e9b6380d356
+
+https://github.com/user-attachments/assets/50d32e26-66fb-4b28-82e8-e534a85fe1d8
 
 
 ---
