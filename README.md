@@ -9,6 +9,13 @@
   </p>
 </div>
 
+
+
+https://github.com/user-attachments/assets/cf9d4762-ce92-428f-a5e7-d3f277ff61f5
+
+
+
+
 Focused on the production **last mile**: eliminating hallucinations, enforcing citation integrity, and shipping lean, auditable Python systems without GPU burn.
 
 <p align="center">
@@ -35,6 +42,7 @@ Before any tool executes, a three-part **Thinking & Control Bundle** frames the 
 ## 🏗️ End-to-End Architecture
 
 ```mermaid
+%%{init: {'theme': 'dark', 'themeVariables': {'lineColor': '#8b949e', 'textColor': '#f0f6fc'}}}%%
 flowchart TB
     subgraph THINK ["🧠 Thinking & Control Bundle (Outside the Forge Suite)"]
         direction LR
@@ -97,6 +105,7 @@ flowchart TB
     style F fill:#161b22,stroke:#38bdf8,color:#f0f6fc
     style RX fill:#161b22,stroke:#a371f7,color:#f0f6fc
     style JM fill:#161b22,stroke:#3fb950,color:#f0f6fc
+    linkStyle default stroke:#8b949e,stroke-width:2px
 ```
 
 ## ⚙️ The Forge Suite (8 Modular Python Tools)
