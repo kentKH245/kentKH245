@@ -1,108 +1,134 @@
 <div align="center">
-
-# Kent (`kentKH245`)
-### Deterministic, Auditable, and Zero-Bloat AI Systems
-
-Building verifiable AI agent workflows, document intelligence pipelines, and CPU-only engineering tools.<br/>
-Focused on solving the production **last mile**: eliminating hallucinations, enforcing citation integrity, and shipping lean Python systems without GPU burn.
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-kentKH245-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kentKH245)
-![Status](https://img.shields.io/badge/Open_To-AI_Agent_Engineering_%7C_FinTech_%26_RegTech_AI_%7C_Consulting-10B981?style=for-the-badge)
-
+  <img src="./assets/avatar.jpg" width="120" alt="kentKH245 Forged K-Shield" />
+  <h1>kentKH245</h1>
+  <p><strong>Auditable, Zero-Bloat AI Engineering Systems</strong><br/>Building verifiable agent workflows, document intelligence pipelines, and CPU-only studio tools in Python.</p>
+  <p>
+    <img src="https://img.shields.io/badge/Python_3-Stdlib_First-58A6FF?style=for-the-badge&logo=python&logoColor=0D1117" alt="Python 3 Stdlib-First" />
+    <img src="https://img.shields.io/badge/Runtime-CPU_Only-3FB950?style=for-the-badge" alt="CPU Only" />
+    <img src="https://img.shields.io/badge/Open_Source-13_Repositories-A371F7?style=for-the-badge" alt="13 Repositories" />
+  </p>
 </div>
 
-## 🪪 About My Works
+Focused on the production **last mile**: eliminating hallucinations, enforcing citation integrity, and shipping lean, auditable Python systems without GPU burn.
 
+<p align="center">
+  <img src="./assets/forge-pipeline.gif" width="840" alt="kentKH245 Thinking Bundle and Forge Suite Film Mode Preview" />
+</p>
+<!-- Tip: Drag and drop assets/kentKH245-film-sparkbot.mp4 into GitHub's README editor to replace or supplement the GIF above with the full 1080p60 narrated video player. -->
 
-https://github.com/user-attachments/assets/50d32e26-66fb-4b28-82e8-e534a85fe1d8
+## 🚀 Where to Start
 
+- **Think before committing effort:** [**cortex-os**](https://github.com/kentKH245/cortex-os) brings Calibrated Candor, Reframe, Diverge, and Pre-Mortem modules to stress-test assumptions before writing code.
+- **Guard multi-step execution:** [**harness-guard**](https://github.com/kentKH245/harness-guard) wraps downstream workflows in dual-confidence gates, auto-rollback ratchets, and offline verification.
+- **Render video without a GPU:** [**frame-forge**](https://github.com/kentKH245/frame-forge) compiles 1080p60 Film Mode MP4s, motion graphics, and interactive WebGPU HTML5 scenes on pure CPU.
 
----
+## 🧠 Thinking & Control Bundle (Outside the Forge Suite)
 
-## ⚙️ The Forge Suite: End-to-End Agent Pipeline
+Before any tool executes, a three-part **Thinking & Control Bundle** frames the problem, locks scope into a contract, and encloses the runtime in strict guardrails:
 
-![The Forge Suite Pipeline](./assets/forge-pipeline.gif)
+| Role | Repository | What It Solves |
+| :--- | :--- | :--- |
+| **Think** | [**cortex-os**](https://github.com/kentKH245/cortex-os) | Standalone cognitive micro-kernel built on Calibrated Candor with on-demand Reframe, Diverge, Pre-Mortem, and Evolve modules to stress-test assumptions before committing effort. |
+| **Triage** | [**intake-gate**](https://github.com/kentKH245/intake-gate) | Front-door ambiguity gate and contract compiler that separates blocking unknowns from safe defaults, selects the minimum pipeline, and emits a strict JSON execution contract. |
+| **Control** | [**harness-guard**](https://github.com/kentKH245/harness-guard) | Enclosing execution control plane and verification harness wrapping downstream workflows with dual-confidence gating, Sem/Log/Fix process oracle, auto-rollback ratchets, and offline checks. |
 
-Instead of disconnected prompts, the **Forge Suite** (fronted by `intake-gate` and governed by `harness-guard`) is a modular, zero-dependency toolkit covering the full lifecycle from ambiguity triage and raw ingestion to verified executive delivery:
+## 🏗️ End-to-End Architecture
 
 ```mermaid
-flowchart LR
-    I["🚦 intake-gate<br/>Triage & Contract"] --> HG
-
-    subgraph HG ["🔒 harness-guard (Execution Control Plane & Verification Harness)"]
+flowchart TB
+    subgraph THINK ["🧠 Thinking & Control Bundle (Outside the Forge Suite)"]
         direction LR
-        A["📄 doc-forge<br/>Ingest"] --> B["🔍 diff-forge<br/>Compare"]
-        A --> C["📚 research-forge<br/>Investigate"]
-        S["🕸️ scraper-forge<br/>Extract"] --> C
-        B --> D["🛡️ audit-forge<br/>Verify"]
-        C --> D
-        D <--> M["🧠 memory-forge<br/>Govern"]
-        D --> E["📊 brief-forge<br/>Deliver"]
-        D --> F["🎬 frame-forge<br/>Render"]
+        COS["🧭 cortex-os<br/>Reframe • Diverge • Pre-Mortem"] --> IG["🚪 intake-gate<br/>Layer 00 Triage & JSON Contract"]
     end
 
-    style I fill:#f1f5f9,stroke:#475569,color:#0f172a
-    style HG fill:#fff1f2,stroke:#e11d48,stroke-width:2px,stroke-dasharray: 6 4,color:#881337
-    style A fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
-    style S fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b
-    style B fill:#f0fdf4,stroke:#16a34a,color:#14532d
-    style C fill:#f0fdf4,stroke:#16a34a,color:#14532d
-    style D fill:#fef3c7,stroke:#d97706,color:#78350f
-    style M fill:#f3e8ff,stroke:#9333ea,color:#3b0764
-    style E fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style F fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    IG -->|contract.json| HG
+
+    subgraph HG ["🔒 harness-guard (Execution Control Plane & Verification Harness)"]
+        direction TB
+        subgraph INGEST ["Ingest & Extract"]
+            direction LR
+            A["📄 doc-forge<br/>Universal Docs -> MD"]
+            S["🕸️ scraper-forge<br/>Web Reverse-Engineering"]
+        end
+        subgraph ANALYZE ["Compare, Investigate & Verify"]
+            direction LR
+            B["🔍 diff-forge<br/>Multi-Format Delta"]
+            C["📚 research-forge<br/>4-Tier Evidence Ledger"]
+            D["🛡️ audit-forge<br/>Citation & Fact Gate"]
+            M["🧠 memory-forge<br/>SQLite + FTS5 Brain"]
+        end
+        subgraph DELIVER ["Deliver & Render"]
+            direction LR
+            E["📊 brief-forge<br/>Exec Packs (HTML/DOCX/PPTX)"]
+            F["🎬 frame-forge<br/>CPU-Only 1080p60 Studio"]
+        end
+
+        A --> B
+        A --> C
+        S --> C
+        B --> D
+        C --> D
+        D <--> M
+        D --> E
+        D --> F
+    end
+
+    subgraph CORE ["🎯 Standalone Dual-Core Engines (Lightweight Single-Skill Modules)"]
+        direction LR
+        RX["🔬 reasoning-xray<br/>System-2 Epistemic Calibration & VETO"]
+        JM["⚡ jev-mode<br/>System-1 Strict JSON-Only Decisions"]
+    end
+
+    style THINK fill:#0d1117,stroke:#a371f7,stroke-width:2px,color:#f0f6fc
+    style COS fill:#161b22,stroke:#a371f7,color:#f0f6fc
+    style IG fill:#161b22,stroke:#58a6ff,color:#f0f6fc
+    style HG fill:#0d1117,stroke:#3fb950,stroke-width:2px,stroke-dasharray:6 4,color:#f0f6fc
+    style INGEST fill:#0d1117,stroke:#30363d,color:#8b949e
+    style ANALYZE fill:#0d1117,stroke:#30363d,color:#8b949e
+    style DELIVER fill:#0d1117,stroke:#30363d,color:#8b949e
+    style CORE fill:#0d1117,stroke:#58a6ff,stroke-width:1.5px,stroke-dasharray:4 4,color:#f0f6fc
+    style A fill:#161b22,stroke:#58a6ff,color:#f0f6fc
+    style S fill:#161b22,stroke:#38bdf8,color:#f0f6fc
+    style B fill:#161b22,stroke:#d29922,color:#f0f6fc
+    style C fill:#161b22,stroke:#a371f7,color:#f0f6fc
+    style D fill:#161b22,stroke:#3fb950,color:#f0f6fc
+    style M fill:#161b22,stroke:#58a6ff,color:#f0f6fc
+    style E fill:#161b22,stroke:#d29922,color:#f0f6fc
+    style F fill:#161b22,stroke:#38bdf8,color:#f0f6fc
+    style RX fill:#161b22,stroke:#a371f7,color:#f0f6fc
+    style JM fill:#161b22,stroke:#3fb950,color:#f0f6fc
 ```
+
+## ⚙️ The Forge Suite (8 Modular Python Tools)
+
+Wrapped inside `harness-guard`, the **Forge Suite** covers the workflow from raw ingestion to verified executive and visual delivery. Core CLI engines run on Python stdlib with zero external dependencies; `frame-forge` uses CPU-only Cairo and FFmpeg.
 
 | Stage | Repository | What It Solves |
 | :--- | :--- | :--- |
-| **Ingest** | **[doc-forge](https://github.com/kentKH245/doc-forge)** | Converts PDF, Office, HTML, audio, and web pages into clean, structure-preserving Markdown for LLM/RAG pipelines. |
-| **Extract** | **[scraper-forge](https://github.com/kentKH245/scraper-forge)** | Zero-dependency web reverse-engineering and repeatable scraper builder for data extraction and internal JSON/API discovery. |
-| **Compare** | **[diff-forge](https://github.com/kentKH245/diff-forge)** | Deterministic contract, spreadsheet, and regulatory circular (HKEX/SFC/HKMA) redlining with numeric delta checks. |
-| **Investigate** | **[research-forge](https://github.com/kentKH245/research-forge)** | Multi-source research CLI with 4-tier source gating, arXiv/DOI/PubMed deduplication, and evidence ledgers. |
-| **Verify** | **[audit-forge](https://github.com/kentKH245/audit-forge)** | Institutional fact-checking and citation/URL integrity auditor across open-web and local-document modes. |
-| **Govern** | **[memory-forge](https://github.com/kentKH245/memory-forge)** | Project-local SQLite + FTS5 bi-temporal agent memory, drift detection, and reusable playbook governance. |
-| **Deliver** | **[brief-forge](https://github.com/kentKH245/brief-forge)** | Compiles executive memos, SOPs, and 16:9 slide decks (DOCX/PPTX/HTML/EML) with built-in PII redaction. |
-| **Render** | **[frame-forge](https://github.com/kentKH245/frame-forge)** | 100% CPU-only Python motion-graphics engine rendering deterministic MP4/GIF explainers with synced narration. |
+| **Ingest** | [**doc-forge**](https://github.com/kentKH245/doc-forge) | Converts PDF, Office, HTML, audio, and web pages into clean, structure-preserving Markdown for LLM and RAG pipelines. |
+| **Extract** | [**scraper-forge**](https://github.com/kentKH245/scraper-forge) | Stdlib Python web reverse-engineering and repeatable scraper CLI with headless CDP capture and auto-repair. |
+| **Compare** | [**diff-forge**](https://github.com/kentKH245/diff-forge) | Multi-format contract, policy, and spreadsheet redlining with numeric delta math and polarity-flip audits. |
+| **Investigate** | [**research-forge**](https://github.com/kentKH245/research-forge) | Multi-source research CLI with 4-tier source gating, canonical arXiv/DOI/PubMed deduplication, and evidence ledgers. |
+| **Verify** | [**audit-forge**](https://github.com/kentKH245/audit-forge) | Fact-checking and citation/URL integrity auditor across open-web and local-document modes. |
+| **Govern** | [**memory-forge**](https://github.com/kentKH245/memory-forge) | Project-local SQLite + FTS5 bi-temporal agent memory, drift detection, and stack-native Second Brain governance. |
+| **Deliver** | [**brief-forge**](https://github.com/kentKH245/brief-forge) | Compiles executive memos, incident reports, SOPs, and 16:9 slide decks (HTML/DOCX/PPTX/EML) with built-in PII redaction. |
+| **Render** | [**frame-forge**](https://github.com/kentKH245/frame-forge) | 100% CPU-only Python film-mode and motion-graphics engine rendering MP4, GIF, and WebGPU HTML5 visuals. |
 
----
+## 🎯 Standalone Dual-Core Engines
 
-## 🎯 Control, Reasoning & Decision Skills
+Lightweight, single-skill cognitive modules that run independently when you want fast structured calibration or typed decisions without spinning up the full bundle:
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚦 <a href="https://github.com/kentKH245/intake-gate">intake-gate</a></h3>
-      <p>Layer 00 bilingual intake triage, blocking ambiguity gate, and contract compiler. Separates missing inputs from safe defaults, picks the minimum downstream pipeline, and emits a ready-to-run JSON contract for <code>harness-guard</code>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔒 <a href="https://github.com/kentKH245/harness-guard">harness-guard</a></h3>
-      <p>Deterministic offline execution-control CLI and adaptive-depth reasoning loop. Enforces dual-confidence gating, readonly scope, auto-rollback ratchets, strategy pivots, and offline contract verification.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔬 <a href="https://github.com/kentKH245/reasoning-xray">reasoning-xray</a></h3>
-      <p>Pure-Markdown epistemic calibration skill for Gemini, Claude, ChatGPT, and DeepSeek. Forces adversarial testing and deterministic <code>VETO</code> escalation to block blind LLM approvals.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/kentKH245/jev-mode">jev-mode</a></h3>
-      <p>Pure-Markdown System-1 typed decision skill inspired by TypeSafe AI's Jev model. Turns chat into a strict JSON-only classifier supporting <code>noul</code>, <code>choice</code>, and <code>score</code> primitives with fail-closed <code>proceed</code>/<code>review</code>/<code>abstain</code> gating.</p>
-    </td>
-  </tr>
-</table>
-
----
+| Engine | Repository | What It Solves |
+| :--- | :--- | :--- |
+| **System-2 Calibration** | [**reasoning-xray**](https://github.com/kentKH245/reasoning-xray) | Pure-Markdown metacognitive audit skill forcing adversarial verification, blind process checks, and hard `VETO` escalation to block rubber-stamp approvals. |
+| **System-1 Typed JSON** | [**jev-mode**](https://github.com/kentKH245/jev-mode) | Strict JSON-only typed decision engine (`noul`, `choice`, `score`) routing every decision cleanly into `proceed`, `review`, or `abstain` with zero prose drift. |
 
 ## 🛠️ Core Stack
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-Zero_Dependency_CLIs-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite_%26_FTS5-Agent_Memory-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers_%26_KV-Serverless-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![CPU Video](https://img.shields.io/badge/CPU--Only_Video-Motion_Graphics-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![Markdown](https://img.shields.io/badge/Agent_Skills-Pure_Markdown-111827?style=flat-square&logo=markdown&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python_3-Stdlib_First-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3" />
+  <img src="https://img.shields.io/badge/SQLite_+_FTS5-Local_Memory-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite FTS5" />
+  <img src="https://img.shields.io/badge/Cairo_+_FFmpeg-CPU_Film_Mode-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="Cairo FFmpeg" />
+  <img src="https://img.shields.io/badge/Mermaid-Architecture_Graphs-FF3670?style=flat-square&logo=mermaid&logoColor=white" alt="Mermaid" />
+  <img src="https://img.shields.io/badge/Three.js-WebGPU_%2F_WebGL2-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js WebGPU" />
+</p>
