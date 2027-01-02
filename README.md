@@ -10,18 +10,11 @@
 </div>
 
 
-
 https://github.com/user-attachments/assets/cf9d4762-ce92-428f-a5e7-d3f277ff61f5
-
-
 
 
 Focused on the production **last mile**: eliminating hallucinations, enforcing citation integrity, and shipping lean, auditable Python systems without GPU burn.
 
-<p align="center">
-  <img src="./assets/forge-pipeline.gif" width="840" alt="kentKH245 Thinking Bundle and Forge Suite Film Mode Preview" />
-</p>
-<!-- Tip: Drag and drop assets/kentKH245-film-sparkbot.mp4 into GitHub's README editor to replace or supplement the GIF above with the full 1080p60 narrated video player. -->
 
 ## 🚀 Where to Start
 
